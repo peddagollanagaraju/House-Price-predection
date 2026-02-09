@@ -1,0 +1,20 @@
+data:
+  target: SalePrice
+  features:
+    - GrLivArea
+    - log_GrLivArea
+    - OverallQual
+    - Neighborhood
+
+train:
+    test_size: 0.2
+    random_state : 42
+  
+model:
+    type: random_forest
+    n_estimators: 300
+    max_depth: 12
+  
+paths:
+    train_data: data/raw/train.csv
+    test_data: data/raw/test.csv
